@@ -1,0 +1,7 @@
+numpy>=1.24,<3.0
+scipy>=1.9,<2.0
+scikit-learn>=1.2,<2.0
+torch>=1.13,<3.0
+tqdm>=4.59,<5.0
+munkres>=1.1.4,<2.0
+joblib>=1.2,<2.0

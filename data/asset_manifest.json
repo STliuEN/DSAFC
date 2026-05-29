@@ -1,0 +1,48 @@
+{
+  "asset_version": "dsafc-main-assets-v1",
+  "description": "Dataset paths are relative to --dataset_dir. AE graph paths are relative to --ae_graph_dir.",
+  "datasets": {
+    "reut": {
+      "format": "npy",
+      "features": "reut/reut_feat.npy",
+      "labels": "reut/reut_label.npy",
+      "raw_adj": "reut/reut_adj.npy",
+      "ae_graph": "reut/ae_graph.txt"
+    },
+    "uat": {
+      "format": "npy",
+      "features": "uat/uat_feat.npy",
+      "labels": "uat/uat_label.npy",
+      "raw_adj": "uat/uat_adj.npy",
+      "ae_graph": "uat/ae_graph.txt"
+    },
+    "amap": {
+      "format": "npy",
+      "features": "amap/amap_feat.npy",
+      "labels": "amap/amap_label.npy",
+      "raw_adj": "amap/amap_adj.npy",
+      "ae_graph": "amap/ae_graph.txt"
+    },
+    "usps": {
+      "format": "npy",
+      "features": "usps/usps_feat.npy",
+      "labels": "usps/usps_label.npy",
+      "raw_adj": "usps/usps_adj.npy",
+      "ae_graph": "usps/ae_graph.txt"
+    },
+    "cora": {
+      "format": "npy",
+      "features": "cora/cora_feat.npy",
+      "labels": "cora/cora_label.npy",
+      "raw_adj": "cora/cora_adj.npy",
+      "ae_graph": "cora/ae_graph.txt"
+    },
+    "cite": {
+      "format": "npy",
+      "features": "cite/cite_feat.npy",
+      "labels": "cite/cite_label.npy",
+      "raw_adj": "cite/cite_adj.npy",
+      "ae_graph": "cite/ae_graph.txt"
+    }
+  }
+}
