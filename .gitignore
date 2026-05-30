@@ -4,3 +4,4 @@ results/
 *.npz
 dataset_assets/
 ae_graph_assets/
+*.rar
